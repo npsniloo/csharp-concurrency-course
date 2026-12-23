@@ -14,7 +14,7 @@ Every lesson has a small console project that you can run and change while you w
 
 | # | Lesson | Folder | Video |
 |---|--------|--------|-------|
-| 1 | What is Concurrency? | [`01-what-is-concurrency`](./01-what-is-concurrency) | [Watch](https://youtube.com/REPLACE_WITH_VIDEO_LINK) |
+| 1 | What is Concurrency? | [`01-what-is-concurrency`](./01-what-is-concurrency) | [Watch](https://youtu.be/0K-WfuemvhI) |
 | 2 | Threads | `02-threads` | Coming soon |
 | 3 | Thread Pool & Tasks | `03-thread-pool-and-tasks` | Coming soon |
 | 4 | Async/Await Internals | `04-async-await-internals` | Coming soon |
